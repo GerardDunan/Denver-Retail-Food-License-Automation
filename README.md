@@ -14,7 +14,7 @@ Using a simple menu, it allows you to:
 2. Save them into an **Excel spreadsheet**
 3. Enrich licenses with **contact information**
 4. Remove licenses that are **no longer pending**
-5. Use **AI (Gemini)** to identify and separate **large corporate chains** from small/local businesses
+5. Use **AI (Gemini)** to identify and separate **large corporate chains** from small/local businesses (Optional)
 
 You do **not** need to understand or edit the code to use this tool.
 
